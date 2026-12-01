@@ -53,6 +53,12 @@ export class NavbarComponent implements OnInit, OnDestroy {
       ],
     },
     {
+      id: 'quests', label: 'Quêtes',
+      sub: [
+        { label: 'Chourave la graine', route: '/quests/chourave-la-graine' },
+      ],
+    },
+    {
       id: 'astuces', label: 'Astuces',
       sub: [
         { label: 'Bien débuter', route: '/eldersWisdom' },

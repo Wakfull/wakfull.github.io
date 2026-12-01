@@ -30,6 +30,7 @@ import { TierlistMakerComponent } from './components/tierlist-maker/tierlist-mak
 import { BetteringWakfuComponent } from './components/bettering-wakfu/bettering-wakfu.component';
 import { GameOnLinuxComponent } from './components/game-on-linux/game-on-linux.component';
 import { AdventureGuideComponent } from './components/adventure-guide/adventure-guide.component';
+import { ChouraveLaGraineComponent } from './components/quests/chourave-la-graine/chourave-la-graine.component';
 
 
 export const routes: Routes = [
@@ -215,6 +216,8 @@ export const routes: Routes = [
     { path:'mimics', component : MimicsComponent },
     { path:'glossary', component : GlossaryComponent },
     { path:'linux', component : GameOnLinuxComponent },
+
+    { path:'quests/chourave-la-graine', component : ChouraveLaGraineComponent}, // TODO : global page of quests, like the one for /stuff
 
     { path:'rift', component : RiftComponents.RiftPageLayoutComponent, // todo : create layout with subnavar to navigate between rifts easily (like /stuff) OR side bar
         children :[
